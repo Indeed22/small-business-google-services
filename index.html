@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Small Business Google Services</title>
+  <meta name="description" content="Setup and fixes for Google Business Profile, Local Services Ads, Search Console, and Google Ads. Send a message to get started.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Small Business Google Services",
+    "description": "Setup and fixes for Google Business Profile, Local Services Ads, Search Console, and Google Ads.",
+    "url": "https://indeed22.github.io/small-business-google-services"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f3f0e8;
+      --bg-deep: #e8e3d6;
+      --ink: #14233d;
+      --muted: #5a574e;
+      --line: #d4cec0;
+      --card: #fbfaf6;
+      --accent: #0B3B8C;
+      --accent-hover: #082C6A;
+      --teal: #1E9E95;
+      --accent-soft: #e4f3f1;
+      --focus: #1E9E95;
+      --radius: 1rem;
+      --shadow: 0 1px 2px rgba(11, 59, 140, 0.06), 0 12px 32px rgba(11, 59, 140, 0.07);
+      --header-h: 4.5rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Nunito, "Segoe UI", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: var(--accent); }
+    a:hover { color: var(--accent-hover); }
+    h1, h2, h3, .brand-name, .wordmark {
+      font-family: Nunito, "Segoe UI", sans-serif;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    h1 { font-size: clamp(2.05rem, 5vw, 3.2rem); margin: 0 0 0.85rem; font-weight: 800; color: var(--accent); }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0 0 0.75rem; font-weight: 800; color: var(--accent); }
+    h3 { font-size: 1.15rem; margin: 0 0 0.4rem; font-weight: 700; }
+    p { margin: 0 0 1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    .skip {
+      position: absolute;
+      left: 0.75rem;
+      top: -3rem;
+      background: var(--ink);
+      color: #fbfaf6;
+      padding: 0.5rem 0.85rem;
+      border-radius: 0.4rem;
+      z-index: 100;
+    }
+    .skip:focus { top: 0.75rem; }
+
+    .wrap {
+      width: min(1120px, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    header.site {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(243, 240, 232, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      min-height: var(--header-h);
+      padding-block: 0.65rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--accent);
+      min-width: 0;
+    }
+    .mark {
+      flex: 0 0 auto;
+      height: 2.85rem;
+      width: auto;
+      overflow: visible;
+    }
+    .wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+    .wordmark-top {
+      font-weight: 800;
+      font-size: 1.02rem;
+    }
+    .wordmark-bot {
+      font-weight: 400;
+      font-size: 1.02rem;
+    }
+    .brand-name {
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      color: var(--accent);
+    }
+
+    nav.primary {
+      display: flex;
+      align-items: center;
+      gap: 0.2rem 1.1rem;
+      flex-wrap: wrap;
+      margin-left: auto;
+    }
+    nav.primary a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    nav.primary a:hover { color: var(--accent); }
+    .header-cta { flex: 0 0 auto; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: var(--accent);
+      color: #fbfaf6;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.2;
+      min-height: 2.75rem;
+    }
+    .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #fbfaf6; }
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .btn-ghost:hover { background: var(--bg-deep); color: var(--ink); border-color: #c9c2b2; }
+    .hero-actions, .form-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+    .hero {
+      padding: 3.4rem 0 3.6rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 0.85rem;
+    }
+    .lede {
+      font-size: clamp(1.12rem, 2vw, 1.28rem);
+      color: var(--muted);
+      max-width: 38rem;
+      margin-bottom: 1.6rem;
+    }
+
+    section { padding: 3.1rem 0; scroll-margin-top: 5.25rem; }
+    section.alt { background: var(--bg-deep); }
+    .section-head { max-width: 38rem; margin-bottom: 1.8rem; }
+    .section-head p { color: var(--muted); }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.3rem 1.45rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .price {
+      font-family: Nunito, "Segoe UI", sans-serif;
+      font-weight: 800;
+      font-size: 2.15rem;
+      letter-spacing: -0.03em;
+      margin: 0 0 0.15rem;
+    }
+    .price span {
+      font-family: Nunito, "Segoe UI", sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0;
+      color: var(--muted);
+      margin-left: 0.15rem;
+    }
+    .card .tag {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 0.55rem;
+    }
+    .card p { color: var(--ink); }
+
+    .other-help {
+      margin-top: 1.5rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.4rem;
+    }
+    .other-help h3 { margin-bottom: 0.25rem; }
+    .other-help > p { color: var(--muted); margin-bottom: 0.9rem; }
+    .other-help ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+    .other-help li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid var(--line);
+    }
+    .other-help li:first-child { padding-top: 0; border-top: 0; }
+    .quote {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .step {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.25rem 1.4rem;
+    }
+    .num {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fbfaf6;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.85rem;
+    }
+    .step h3 { font-size: 1.2rem; }
+    .step p { color: var(--muted); }
+
+    .faq { display: grid; gap: 0.85rem; max-width: 46rem; }
+    .qa {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) - 0.15rem);
+      padding: 1.05rem 1.15rem;
+    }
+    .qa h3 { font-size: 1.05rem; font-family: Nunito, "Segoe UI", sans-serif; font-weight: 700; letter-spacing: 0; }
+    .qa p { color: var(--muted); }
+
+    #thanks:target {
+      display: block;
+    }
+    .thanks {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #c5d9d5;
+      color: var(--accent-hover);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.25rem;
+      font-weight: 600;
+    }
+
+    form.contact {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 0.15rem);
+      padding: 1.4rem;
+      box-shadow: var(--shadow);
+      max-width: 40rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+    .field { margin-bottom: 0.9rem; }
+    .grid-2 .field { margin-bottom: 0; }
+    .grid-2 { margin-bottom: 0.9rem; }
+    label, .label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 0.35rem;
+    }
+    .hint {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      font: inherit;
+      color: var(--ink);
+      background: #fbfaf6;
+      border: 1px solid #cfc9bb;
+      border-radius: 0.6rem;
+      padding: 0.7rem 0.8rem;
+      outline: none;
+    }
+    textarea { min-height: 8rem; resize: vertical; }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--focus);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.2);
+    }
+    .honey {
+      position: absolute;
+      left: -9999px;
+      height: 0;
+      overflow: hidden;
+    }
+    button.btn { width: auto; min-width: 10rem; }
+
+    footer.site {
+      border-top: 1px solid var(--line);
+      padding: 1.6rem 0 2.1rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer.site .brand-name { color: var(--ink); font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .disclaimer { max-width: 36rem; }
+
+    @media (max-width: 860px) {
+      .packages, .steps { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(1120px, calc(100% - 1.5rem)); }
+      .header-inner {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+          "brand cta"
+          "nav nav";
+        gap: 0.4rem 0.75rem;
+        align-items: center;
+        min-height: 0;
+        padding-block: 0.55rem;
+      }
+      .brand { grid-area: brand; }
+      .header-cta { grid-area: cta; padding: 0.55rem 0.95rem; font-size: 0.95rem; }
+      nav.primary {
+        grid-area: nav;
+        margin-left: 0;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 0.85rem 1.05rem;
+      }
+      .grid-2 { grid-template-columns: 1fr; }
+      .hero { padding: 2.2rem 0 2.5rem; }
+      section { padding: 2.4rem 0; scroll-margin-top: 6.25rem; }
+      form.contact { padding: 1.1rem; }
+      .other-help li { flex-direction: column; gap: 0.15rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="mark" viewBox="8 2 84 130" aria-hidden="true" focusable="false">
+  <path fill="#0B3B8C" fill-rule="evenodd" d="M 50.000 124.000 L 19.060 56.098 A 34.000 34.000 0 1 1 80.940 56.098 Z M 50.000 17.500 A 12.500 12.500 0 1 0 50.000 42.500 A 12.500 12.500 0 1 0 50.000 17.500 Z"/>
+  <defs>
+    <clipPath id="sbgs-awning">
+      <path d="M 19.405 63.000 L 80.595 63.000 L 73.532 78.500 A 3.362 3.362 0 0 1 66.809 78.500 A 3.362 3.362 0 0 1 60.085 78.500 A 3.362 3.362 0 0 1 53.362 78.500 A 3.362 3.362 0 0 1 46.638 78.500 A 3.362 3.362 0 0 1 39.915 78.500 A 3.362 3.362 0 0 1 33.191 78.500 A 3.362 3.362 0 0 1 26.468 78.500 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sbgs-awning)">
+    <rect x="19.405" y="62.500" width="6.269" height="20.862" fill="#1E9E95"/>
+    <rect x="25.524" y="62.500" width="6.269" height="20.862" fill="#F7F4EC"/>
+    <rect x="31.643" y="62.500" width="6.269" height="20.862" fill="#1E9E95"/>
+    <rect x="37.762" y="62.500" width="6.269" height="20.862" fill="#F7F4EC"/>
+    <rect x="43.881" y="62.500" width="6.269" height="20.862" fill="#1E9E95"/>
+    <rect x="50.000" y="62.500" width="6.269" height="20.862" fill="#F7F4EC"/>
+    <rect x="56.119" y="62.500" width="6.269" height="20.862" fill="#1E9E95"/>
+    <rect x="62.238" y="62.500" width="6.269" height="20.862" fill="#F7F4EC"/>
+    <rect x="68.357" y="62.500" width="6.269" height="20.862" fill="#1E9E95"/>
+    <rect x="74.476" y="62.500" width="6.269" height="20.862" fill="#F7F4EC"/>
+  </g>
+  <path fill="none" stroke="#1E9E95" stroke-width="1.2" d="M 19.405 63.000 L 80.595 63.000 L 73.532 78.500 A 3.362 3.362 0 0 1 66.809 78.500 A 3.362 3.362 0 0 1 60.085 78.500 A 3.362 3.362 0 0 1 53.362 78.500 A 3.362 3.362 0 0 1 46.638 78.500 A 3.362 3.362 0 0 1 39.915 78.500 A 3.362 3.362 0 0 1 33.191 78.500 A 3.362 3.362 0 0 1 26.468 78.500 Z"/>
+  <rect x="19.405" y="63.000" width="61.189" height="2.200" fill="#1E9E95"/>
+  <rect x="40.000" y="79.700" width="20.000" height="14.300" rx="1.2" fill="#1E9E95"/>
+</svg>
+        <span class="wordmark">
+          <span class="wordmark-top">Small Business</span>
+          <span class="wordmark-bot">Google Services</span>
+        </span>
+      </a>
+      <nav class="primary" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn header-cta" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow">Small Business Google Services</p>
+        <h1>Setup and fixes for Google Business Profile, ads, and Search Console.</h1>
+        <p class="lede">Plain packages that spell out exactly what is included. Send a short message to get started.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#services">See packages</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Google Business Profile</h2>
+          <p>Three packages. Pick the one that fits.</p>
+        </div>
+        <div class="packages">
+          <article class="card">
+            <p class="tag">Profile audit</p>
+            <p class="price">$40</p>
+            <p>A review of the current profile and a prioritized list of what to fix.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Setup or rebuild</p>
+            <p class="price">$90</p>
+            <p>Full profile setup or rebuild, photos, two posts, and a walkthrough of Google’s verification step.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Full setup plus extras</p>
+            <p class="price">$150</p>
+            <p>Everything in the $90 package, plus four posts, Q&amp;A, services written around local search terms, and a review link and QR code to share with real customers.</p>
+          </article>
+        </div>
+        <div class="other-help">
+          <h3>Other help</h3>
+          <p>These are also available. Ask for a quote.</p>
+          <ul>
+            <li><span>Google Local Services Ads setup help</span><span class="quote">Ask for a quote</span></li>
+            <li><span>Google Search Console setup and help</span><span class="quote">Ask for a quote</span></li>
+            <li><span>Google Ads setup and help</span><span class="quote">Ask for a quote</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Process</p>
+          <h2>How it works</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="num" aria-hidden="true">1</div>
+            <h3>Send a note</h3>
+            <p>Reach out through the form and say what kind of help is needed.</p>
+          </article>
+          <article class="step">
+            <div class="num" aria-hidden="true">2</div>
+            <h3>Add us as a manager</h3>
+            <p>You add us as a manager on your profile or account. We never need your password.</p>
+          </article>
+          <article class="step">
+            <div class="num" aria-hidden="true">3</div>
+            <h3>Work, then a recap</h3>
+            <p>We do the work and send a short recap in plain English.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Questions</p>
+          <h2>FAQ</h2>
+        </div>
+        <div class="faq">
+          <article class="qa">
+            <h3>What is included in each Google Business Profile package?</h3>
+            <p>The $40 package is an audit and a prioritized fix list. The $90 package is a full setup or rebuild, photos, two posts, and a walkthrough of Google’s verification step. The $150 package includes everything in the $90 package, plus four posts, Q&amp;A, services written around local search terms, and a review link and QR code to share with real customers.</p>
+          </article>
+          <article class="qa">
+            <h3>Is ad spend included with Google Ads help?</h3>
+            <p>No. Google Ads help covers setup and account work. Any money spent on ads is billed by Google, separate from the service fee.</p>
+          </article>
+          <article class="qa">
+            <h3>How long does verification or approval take?</h3>
+            <p>Google decides verification and approval. Timing is up to Google.</p>
+          </article>
+          <article class="qa">
+            <h3>Do you need a password?</h3>
+            <p>No. You add us as a manager on your profile or account. Access can be removed at any time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch</h2>
+          <p>Tell us a little about the business and what you need. We will follow up by email.</p>
+        </div>
+        <p class="thanks" id="thanks">Thanks, your message was sent. We will follow up soon.</p>
+        <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="e1e5d137-ce20-441d-a404-3bf1da4534a7">
+          <input type="hidden" name="subject" value="New inquiry — Small Business Google Services">
+          <input type="hidden" name="from_name" value="Small Business Google Services website">
+          <input type="hidden" name="redirect" value="https://indeed22.github.io/small-business-google-services/#thanks">
+          <div class="honey" aria-hidden="true">
+            <label>Leave this field empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="field">
+            <label for="business">Business name <span class="hint">(required)</span></label>
+            <input type="text" id="business" name="business" required autocomplete="organization">
+          </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="person">Your name <span class="hint">(required)</span></label>
+              <input type="text" id="person" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="hint">(required)</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="field">
+            <label for="phone">Best phone number to reach you <span class="hint">(required)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="service">What do you need help with? <span class="hint">(required)</span></label>
+            <select id="service" name="service" required>
+              <option value="" selected disabled>Choose one</option>
+              <option>Google Business Profile — $40 audit</option>
+              <option>Google Business Profile — $90 setup or rebuild</option>
+              <option>Google Business Profile — $150 full setup</option>
+              <option>Google Local Services Ads</option>
+              <option>Google Search Console</option>
+              <option>Google Ads</option>
+              <option>Something else or not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Tell us a little more <span class="hint">(required)</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn" type="submit">Send message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="brand-name">Small Business Google Services</div>
+      <p class="disclaimer">Independent service. Not affiliated with or endorsed by Google.</p>
+    </div>
+  </footer>
+</body>
+</html>
